@@ -15,4 +15,4 @@
   - 支持内置 3 套相册切换与 **➕ 访客本地传图**！
 
 ## 📄 开源协议
-MIT License © 2026 星宇 (xing-xingyu)
+MIT License © 2026 宇诺 (xing-xingyu)
